@@ -21,7 +21,7 @@ import { getSiteContent, type SiteData } from "@/lib/content.functions";
 import { GOOGLE_TAG_ID, GOOGLE_TAG_MANAGER_ID } from "@/lib/analytics-config";
 import { captureAttribution } from "@/lib/utm";
 import { isStaleBuildError, reloadForNewBuild } from "@/lib/stale-build";
-import { CONTACT, SOCIALS } from "@/lib/site-content";
+import { CONTACT, GEO, GOOGLE_MAPS_URL, SOCIALS } from "@/lib/site-content";
 import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
@@ -243,15 +243,50 @@ function RootShell({ children }: { children: ReactNode }) {
               "@context": "https://schema.org",
               "@graph": [
                 {
-                  "@type": "Organization",
+                  // Matches the Google Business Profile (name, address, phone, hours)
+                  // so search engines tie the site and the profile together.
+                  "@type": ["Organization", "LocalBusiness"],
                   "@id": "https://eliteforums.co.in/#organization",
                   name: "Elite Forums",
                   url: "https://eliteforums.co.in/",
                   logo: "https://eliteforums.co.in/favicon.png",
+                  image: "https://eliteforums.co.in/og-image.png",
                   description:
-                    "A community for aspiring founders, students, colleges, E-Cells and mentors across India.",
-                  areaServed: "IN",
-                  sameAs: [SOCIALS.instagram, SOCIALS.linkedin],
+                    "An India-focused startup community connecting aspiring founders, students, colleges, E-Cells, mentors and partners through programmes, events and college partnerships.",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress:
+                      "Shop No 101, Mahadev House, Opposite MSEB Office, Indian Oil Road, Vasai East",
+                    addressLocality: "Vasai",
+                    addressRegion: "Maharashtra",
+                    postalCode: "401208",
+                    addressCountry: "IN",
+                  },
+                  openingHoursSpecification: [
+                    {
+                      "@type": "OpeningHoursSpecification",
+                      dayOfWeek: [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday",
+                        "Saturday",
+                        "Sunday",
+                      ],
+                      opens: "09:00",
+                      closes: "20:00",
+                    },
+                  ],
+                  geo: { "@type": "GeoCoordinates", ...GEO },
+                  hasMap: GOOGLE_MAPS_URL,
+                  founder: {
+                    "@type": "Person",
+                    name: "Harsh Santosh Tambade",
+                    url: "https://harshtambade.eliteforums.co.in/",
+                  },
+                  areaServed: { "@type": "Country", name: "India" },
+                  sameAs: [SOCIALS.instagram, SOCIALS.linkedin, GOOGLE_MAPS_URL],
                   email: CONTACT.email,
                   telephone: CONTACT.phone.replace(/\s/g, ""),
                   contactPoint: [

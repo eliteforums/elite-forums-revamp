@@ -22,3 +22,13 @@ Elite Forums lists three programmes: Startup Cohort Program, Startup Incubation 
 ## Source and freshness
 
 Use the linked pages as the source of truth for current event dates, programme availability, pricing, application requirements and legal terms. Do not infer endorsements, guaranteed funding or outcomes that are not stated on the official pages.
+
+## Our platforms
+
+- [InnovaHack](https://innovahack.eliteforums.co.in/): AI and startup hackathon
+- [Diploma Network](https://trainings.eliteforums.co.in/): trainings and notes for diploma students
+- [Elite Classroom](https://classroom.eliteforums.co.in/): learning platform
+- [Elite CRM](https://crm.eliteforums.co.in/): AI-powered CRM
+- [Elite Forms](https://forms.eliteforums.co.in/): form automation
+- [PrepAI](https://prepai.eliteforums.co.in/): AI interview preparation
+- [InvoIndia](https://invoindia.eliteforums.co.in/): GST invoice generator

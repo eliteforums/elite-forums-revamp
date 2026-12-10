@@ -2,7 +2,7 @@ import { useContent } from "@/lib/content-context";
 import { Logo } from "./Logo";
 import { SmartLink } from "./SmartLink";
 import { ContactDetails, SocialLinks } from "./Socials";
-import { itemText } from "@/lib/site-content";
+import { itemText, PLATFORMS } from "@/lib/site-content";
 
 const COLUMNS = [
   { id: "explore", name: "Column 1" },
@@ -47,6 +47,21 @@ export function Footer() {
           );
         })}
       </div>
+      <nav
+        aria-label="Elite Forums platforms"
+        className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-5 gap-y-2 border-t border-border px-5 py-5 text-xs md:px-8"
+      >
+        <span className="eyebrow text-muted-foreground">Our platforms</span>
+        {PLATFORMS.map((p) => (
+          <a
+            key={p.url}
+            href={p.url}
+            className="text-foreground/70 transition-colors hover:text-electric"
+          >
+            {p.name}
+          </a>
+        ))}
+      </nav>
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 border-t border-border px-5 py-6 text-xs text-muted-foreground md:flex-row md:px-8">
         <span>
           © {new Date().getFullYear()} {c.t("footer.copyright")}

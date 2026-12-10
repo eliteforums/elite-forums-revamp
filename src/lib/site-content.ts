@@ -29,6 +29,20 @@ export const CONTACT = {
   founderEmail: "harsh.tambade@eliteforums.co.in",
   phone: "+91 93225 10601",
 };
+/** The Elite Forums Google Business Profile on Google Maps. */
+export const GOOGLE_MAPS_URL = "https://maps.google.com/?cid=9316616339748903805";
+export const GEO = { latitude: 19.3883646, longitude: 72.8302196 };
+
+/** Elite Forums products, linked from every page's footer. */
+export const PLATFORMS = [
+  { name: "InnovaHack", url: "https://innovahack.eliteforums.co.in/" },
+  { name: "Diploma Network", url: "https://trainings.eliteforums.co.in/" },
+  { name: "Elite Classroom", url: "https://classroom.eliteforums.co.in/" },
+  { name: "Elite CRM", url: "https://crm.eliteforums.co.in/" },
+  { name: "Elite Forms", url: "https://forms.eliteforums.co.in/" },
+  { name: "PrepAI", url: "https://prepai.eliteforums.co.in/" },
+  { name: "InvoIndia", url: "https://invoindia.eliteforums.co.in/" },
+] as const;
 const WHATSAPP_COMMUNITY = SOCIALS.whatsapp;
 
 export type Item = Record<string, string | string[]>;

@@ -14,13 +14,25 @@ export function absoluteUrl(pathOrUrl: string) {
   return `${SITE_URL}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
 }
 
+/** Keep meta descriptions within the ~160 characters search results show. */
+function clampDescription(text: string, max = 158) {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:—-]+$/, "")}…`;
+}
+
 export function pageMeta(
   title: string,
   description: string,
   path = "/",
   options: PageMetaOptions = {},
 ) {
-  const fullTitle = `${title} — Elite Forums`;
+  // Search engines cut titles at roughly 60–65 characters; drop the brand
+  // suffix rather than let a long page title get truncated.
+  const branded = `${title} — Elite Forums`;
+  const fullTitle = branded.length > 65 ? title : branded;
+  description = clampDescription(description);
   const canonical = absoluteUrl(path);
   const image = absoluteUrl(options.image ?? "/og-image.png");
   const usesDefaultImage = options.image === undefined;
