@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /lms
 
-Sitemap: https://eliteforums.in/sitemap.xml
+Sitemap: https://eliteforums.co.in/sitemap.xml

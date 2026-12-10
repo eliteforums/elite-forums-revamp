@@ -2,7 +2,7 @@ import { Logo, LogoMark } from "@/components/site/Logo";
 import { useContent } from "@/lib/content-context";
 import { formatDate, type PublicCertificate } from "@/lib/lms";
 
-export const SITE_ORIGIN = "https://eliteforums.in";
+export const SITE_ORIGIN = "https://eliteforums.co.in";
 
 function Signature({ name, title, image }: { name: string; title: string; image: string }) {
   return (
@@ -101,7 +101,7 @@ export function CertificateArt({ certificate }: { certificate: PublicCertificate
             <div className="text-right text-[1cqw] leading-snug">
               <p className="font-semibold uppercase tracking-[0.12em]">Verify at</p>
               <p className="mt-[0.3cqw] break-all text-ink-muted">
-                eliteforums.in/certificates/{certificate.serial}
+                eliteforums.co.in/certificates/{certificate.serial}
               </p>
             </div>
           </div>

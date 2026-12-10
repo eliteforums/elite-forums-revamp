@@ -352,7 +352,7 @@ function EventDrawer({
         </FieldLabel>
         <FieldLabel
           label="Web address"
-          hint={`eliteforums.in/events/${draft.slug || "your-event"} — lowercase letters, numbers and hyphens.`}
+          hint={`eliteforums.co.in/events/${draft.slug || "your-event"} — lowercase letters, numbers and hyphens.`}
         >
           <input
             className={fieldCls}

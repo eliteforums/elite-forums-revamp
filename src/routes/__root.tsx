@@ -106,7 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Join Elite Forums, an India-focused startup community for aspiring founders and student entrepreneurs. Explore founder programmes, events, college partnerships and practical resources.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://eliteforums.in/" },
+      { property: "og:url", content: "https://eliteforums.co.in/" },
       { property: "og:site_name", content: "Elite Forums" },
       { property: "og:locale", content: "en_IN" },
       {
@@ -118,8 +118,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Join Elite Forums, an India-focused startup community for aspiring founders and student entrepreneurs. Explore founder programmes, events, college partnerships and practical resources.",
       },
-      { property: "og:image", content: "https://eliteforums.in/og-image.png" },
-      { property: "og:image:secure_url", content: "https://eliteforums.in/og-image.png" },
+      { property: "og:image", content: "https://eliteforums.co.in/og-image.png" },
+      { property: "og:image:secure_url", content: "https://eliteforums.co.in/og-image.png" },
       { property: "og:image:alt", content: "Elite Forums founder and startup ecosystem" },
       { name: "twitter:card", content: "summary_large_image" },
       {
@@ -131,7 +131,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Join an India-focused community for aspiring founders, student entrepreneurs, colleges and E-Cells.",
       },
-      { name: "twitter:image", content: "https://eliteforums.in/og-image.png" },
+      { name: "twitter:image", content: "https://eliteforums.co.in/og-image.png" },
       { name: "twitter:image:alt", content: "Elite Forums founder and startup ecosystem" },
       { name: "theme-color", content: "#0a0a0a" },
       ...(import.meta.env.VITE_GOOGLE_SITE_VERIFICATION
@@ -244,10 +244,10 @@ function RootShell({ children }: { children: ReactNode }) {
               "@graph": [
                 {
                   "@type": "Organization",
-                  "@id": "https://eliteforums.in/#organization",
+                  "@id": "https://eliteforums.co.in/#organization",
                   name: "Elite Forums",
-                  url: "https://eliteforums.in/",
-                  logo: "https://eliteforums.in/favicon.png",
+                  url: "https://eliteforums.co.in/",
+                  logo: "https://eliteforums.co.in/favicon.png",
                   description:
                     "A community for aspiring founders, students, colleges, E-Cells and mentors across India.",
                   areaServed: "IN",
@@ -273,10 +273,10 @@ function RootShell({ children }: { children: ReactNode }) {
                 },
                 {
                   "@type": "WebSite",
-                  "@id": "https://eliteforums.in/#website",
+                  "@id": "https://eliteforums.co.in/#website",
                   name: "Elite Forums",
-                  url: "https://eliteforums.in/",
-                  publisher: { "@id": "https://eliteforums.in/#organization" },
+                  url: "https://eliteforums.co.in/",
+                  publisher: { "@id": "https://eliteforums.co.in/#organization" },
                   inLanguage: "en-IN",
                 },
               ],

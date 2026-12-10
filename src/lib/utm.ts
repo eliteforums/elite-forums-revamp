@@ -97,7 +97,7 @@ export function tagOutboundLink(href: string, campaign: string): string {
     const visitor = currentAttribution();
     const tags = visitor.utm_source
       ? visitor
-      : { utm_source: "eliteforums.in", utm_medium: "referral", utm_campaign: campaign };
+      : { utm_source: "eliteforums.co.in", utm_medium: "referral", utm_campaign: campaign };
     for (const key of UTM_KEYS) {
       const value = tags[key];
       if (value) url.searchParams.set(key, value);

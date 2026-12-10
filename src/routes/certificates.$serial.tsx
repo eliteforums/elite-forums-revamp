@@ -58,7 +58,7 @@ function CertificatePage() {
         <h1 className="mt-5 font-display text-3xl font-semibold">Certificate not found</h1>
         <p className="mt-3 text-sm leading-6 text-muted-foreground">
           There's no Elite Forums certificate with this ID. Check the link or the ID printed on the
-          certificate, or write to admin@eliteforums.in to verify it.
+          certificate, or write to admin@eliteforums.co.in to verify it.
         </p>
       </section>
     );

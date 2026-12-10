@@ -110,7 +110,7 @@ export function SeoFields({
   return (
     <div className="space-y-4">
       <div className="rounded-xl border border-border bg-white p-4 text-left">
-        <p className="truncate text-xs text-[#4d5156]">eliteforums.in{path}</p>
+        <p className="truncate text-xs text-[#4d5156]">eliteforums.co.in{path}</p>
         <p className="mt-1 line-clamp-1 text-lg leading-6 text-[#1a0dab]">{title}</p>
         <p className="mt-1 line-clamp-2 text-sm leading-5 text-[#4d5156]">{description}</p>
       </div>

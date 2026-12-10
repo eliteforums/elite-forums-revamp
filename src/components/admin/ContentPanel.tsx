@@ -239,7 +239,7 @@ function SearchPreview({
       <p className="text-[0.7rem] font-medium uppercase tracking-wide text-[#70757a]">
         Google preview
       </p>
-      <p className="mt-2 truncate text-xs text-[#4d5156]">eliteforums.in{path}</p>
+      <p className="mt-2 truncate text-xs text-[#4d5156]">eliteforums.co.in{path}</p>
       <p className="mt-1 line-clamp-1 text-lg leading-6 text-[#1a0dab]">{title} — Elite Forums</p>
       <p className="mt-1 line-clamp-2 text-sm leading-5 text-[#4d5156]">{description}</p>
       <p className="mt-3 text-xs text-[#70757a]">

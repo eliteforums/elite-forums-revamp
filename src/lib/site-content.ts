@@ -25,8 +25,8 @@ export const SOCIALS = {
   whatsapp: "https://chat.whatsapp.com/CQpXqdTHh6p8UnzSzdjfTj",
 };
 export const CONTACT = {
-  email: "admin@eliteforums.in",
-  founderEmail: "harsh.tambade@eliteforums.in",
+  email: "admin@eliteforums.co.in",
+  founderEmail: "harsh.tambade@eliteforums.co.in",
   phone: "+91 93225 10601",
 };
 const WHATSAPP_COMMUNITY = SOCIALS.whatsapp;

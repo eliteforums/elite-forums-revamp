@@ -135,7 +135,7 @@ function SignIn() {
               type="email"
               className={fieldCls}
               autoComplete="username"
-              placeholder="you@eliteforums.in"
+              placeholder="you@eliteforums.co.in"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required

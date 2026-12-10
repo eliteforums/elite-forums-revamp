@@ -1,4 +1,4 @@
-export const SITE_URL = "https://eliteforums.in";
+export const SITE_URL = "https://eliteforums.co.in";
 
 type PageMetaOptions = {
   image?: string;
